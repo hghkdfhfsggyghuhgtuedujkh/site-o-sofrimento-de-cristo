@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#190d0e">
+  <meta name="description" content="Conheça O sofrimento de Cristo — A arquitetura da salvação, de Júlio Richard. Uma jornada bíblica da criação à cruz e à ressurreição.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="O sofrimento de Cristo | Júlio Richard">
+  <meta property="og:description" content="A arquitetura da salvação — conheça o livro e encontre sua edição.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/hghkdfhfsggyghuhgtuedujkh/site-o-sofrimento-de-cristo/main/capa.webp">
+  <title>O sofrimento de Cristo — Júlio Richard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink:#1a1011; --ink2:#281819; --wine:#6f292b; --wine2:#8f3a3b;
+      --paper:#f4efe9; --paper2:#e8ded5; --muted:#bcaeaa; --white:#fffaf6;
+      --line:rgba(255,255,255,.14); --gold:#c6a77a;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"DM Sans",Arial,sans-serif; }
+    a { color:inherit; }
+    .topbar { background:#120a0b; color:#f8eee8; border-bottom:1px solid var(--line); }
+    .nav { width:min(1120px,92%); margin:auto; min-height:72px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-size:12px; letter-spacing:.22em; font-weight:700; text-transform:uppercase; }
+    .navlinks { display:flex; gap:26px; font-size:13px; color:#d9c9c3; }
+    .navlinks a { text-decoration:none; }
+    .navlinks a:hover { color:white; }
+    .hero { position:relative; overflow:hidden; background:
+      radial-gradient(ellipse at 78% 18%, rgba(139,49,48,.48), transparent 40%),
+      linear-gradient(115deg,#160c0d 0%,#2a1214 52%,#471a1b 100%); color:var(--white); }
+    .hero:before { content:""; position:absolute; inset:0; opacity:.18; background-image:radial-gradient(#d4a6a0 .7px,transparent .7px); background-size:19px 19px; mask-image:linear-gradient(90deg,transparent,#000); }
+    .hero-inner { position:relative; width:min(1120px,92%); margin:auto; padding:82px 0 88px; display:grid; grid-template-columns:1.08fr .92fr; align-items:center; gap:62px; }
+    .eyebrow { color:#d9b5a7; text-transform:uppercase; letter-spacing:.22em; font-size:11px; font-weight:700; }
+    h1 { font:600 clamp(42px,6vw,72px)/1.02 "Playfair Display",Georgia,serif; letter-spacing:-.035em; margin:22px 0 14px; max-width:650px; }
+    .subtitle { color:#e4c9c0; font:500 clamp(20px,2.4vw,27px)/1.3 "Playfair Display",Georgia,serif; }
+    .lead { max-width:570px; color:#e6d9d4; line-height:1.8; font-size:16px; margin:25px 0 30px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; }
+    .btn { display:inline-flex; justify-content:center; align-items:center; min-height:48px; padding:0 21px; border-radius:3px; font-size:13px; font-weight:700; text-decoration:none; transition:.2s ease; }
+    .btn-primary { background:#f4e9e0; color:#261516; }
+    .btn-primary:hover { background:white; transform:translateY(-2px); }
+    .btn-outline { border:1px solid rgba(255,255,255,.42); color:white; }
+    .btn-outline:hover { background:rgba(255,255,255,.1); }
+    .book-wrap { display:flex; justify-content:center; perspective:1000px; }
+    .book { width:min(340px,78%); aspect-ratio: .704; object-fit:cover; display:block; box-shadow:22px 24px 50px rgba(0,0,0,.48), 0 0 0 1px rgba(255,255,255,.18); transform:rotateY(-7deg) rotateZ(1deg); }
+    .section { padding:86px 0; }
+    .container { width:min(1000px,90%); margin:auto; }
+    .section-kicker { color:var(--wine2); text-transform:uppercase; letter-spacing:.2em; font-size:11px; font-weight:700; }
+    h2 { font:600 clamp(31px,4vw,45px)/1.12 "Playfair Display",Georgia,serif; margin:13px 0 18px; letter-spacing:-.02em; }
+    .intro { max-width:740px; color:#5e5050; font-size:16px; line-height:1.85; }
+    .features { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; margin-top:40px; background:#d9cbc2; border:1px solid #d9cbc2; }
+    .feature { background:var(--paper); padding:25px; }
+    .feature-num { color:var(--wine2); font:600 28px "Playfair Display",Georgia,serif; }
+    .feature h3 { font:600 19px "Playfair Display",Georgia,serif; margin:12px 0 8px; }
+    .feature p { color:#655858; font-size:13px; line-height:1.7; margin:0; }
+    .buy-section { background:#e9dfd7; }
+    .buy-head { display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:34px; }
+    .buy-head p { max-width:370px; color:#685a58; line-height:1.7; font-size:14px; margin:0 0 6px; }
+    .cards { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+    .card { background:#fbf8f4; border:1px solid #ded2c9; padding:24px; display:flex; flex-direction:column; min-height:205px; }
+    .tag { color:var(--wine2); text-transform:uppercase; letter-spacing:.16em; font-size:10px; font-weight:700; }
+    .card h3 { font:600 22px "Playfair Display",Georgia,serif; margin:12px 0 7px; }
+    .card p { color:#6a5c59; font-size:13px; line-height:1.6; margin:0 0 22px; }
+    .card .btn { margin-top:auto; align-self:flex-start; background:var(--ink2); color:white; }
+    .card .btn:hover { background:var(--wine); }
+    .author { background:#1c1112; color:#f8eee8; }
+    .author-grid { display:grid; grid-template-columns:.65fr 1.35fr; gap:55px; align-items:center; }
+    .monogram { width:150px; height:150px; border:1px solid rgba(255,255,255,.25); border-radius:50%; display:grid; place-items:center; color:#e5c9bb; font:500 52px "Playfair Display",Georgia,serif; margin:auto; }
+    .author .section-kicker { color:#d1a99a; }
+    .author h2 { color:#fff8f2; }
+    .author p { color:#d2c3bd; line-height:1.85; font-size:15px; max-width:680px; }
+    .closing { text-align:center; background:#f8f4ef; padding:75px 20px; }
+    .closing blockquote { max-width:720px; margin:0 auto; color:#3b2526; font:500 clamp(23px,3vw,34px)/1.4 "Playfair Display",Georgia,serif; }
+    .closing p { color:#806e69; font-size:12px; letter-spacing:.12em; text-transform:uppercase; margin-top:22px; }
+    footer { background:#120a0b; color:#b9aaa4; padding:25px 4%; text-align:center; font-size:11px; line-height:1.8; }
+    footer strong { color:#f4e9e0; font-weight:600; }
+    @media(max-width:760px) {
+      .nav { min-height:62px; } .navlinks { gap:14px; font-size:11px; }
+      .hero-inner { grid-template-columns:1fr; gap:42px; padding:62px 0 68px; }
+      .hero-copy { text-align:center; } .lead { margin-left:auto; margin-right:auto; }
+      .actions { justify-content:center; } .book { width:min(270px,70%); }
+      .section { padding:65px 0; } .features { grid-template-columns:1fr; }
+      .buy-head { display:block; } .buy-head p { margin-top:12px; }
+      .cards { grid-template-columns:1fr; } .author-grid { grid-template-columns:1fr; gap:28px; text-align:center; }
+      .monogram { width:112px; height:112px; font-size:40px; }
+    }
+    @media(max-width:390px) { .navlinks { gap:10px; } .brand { font-size:10px; } .btn { width:100%; } }
+    @media(prefers-reduced-motion:reduce) { html{scroll-behavior:auto} *,*:before,*:after{transition:none!important} }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Navegação principal">
+      <div class="brand">Júlio Richard · Autor</div>
+      <div class="navlinks">
+        <a href="#livro">O livro</a>
+        <a href="#edicoes">Edições</a>
+        <a href="#autor">Autor</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow">Uma jornada pela história da salvação</div>
+          <h1>O sofrimento<br>de Cristo</h1>
+          <div class="subtitle">A arquitetura da salvação</div>
+          <p class="lead">Da criação à promessa de um Salvador, do ministério de Jesus à cruz e à ressurreição: um percurso bíblico, histórico e reflexivo sobre o significado da entrega de Cristo.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#edicoes">Encontrar minha edição</a>
+            <a class="btn btn-outline" href="#livro">Conhecer o livro</a>
+          </div>
+        </div>
+        <div class="book-wrap">
+          <img class="book" src="https://raw.githubusercontent.com/hghkdfhfsggyghuhgtuedujkh/site-o-sofrimento-de-cristo/main/capa.webp" alt="Capa do livro O sofrimento de Cristo, de Júlio Richard">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="livro">
+      <div class="container">
+        <div class="section-kicker">Sobre a obra</div>
+        <h2>Mais do que acompanhar a cruz,<br>compreender sua história.</h2>
+        <p class="intro">O sofrimento de Cristo percorre a narrativa bíblica desde a rebelião no céu, a criação e a entrada do pecado no mundo até a promessa de um Salvador. Em seguida, acompanha o nascimento, o crescimento e o ministério de Jesus, os acontecimentos que antecedem sua prisão, os julgamentos, a crucificação e a ressurreição. A obra relaciona os relatos bíblicos à história, à arqueologia e à medicina, procurando distinguir o que os textos afirmam das interpretações e hipóteses que os acompanham.</p>
+        <div class="features">
+          <article class="feature">
+            <div class="feature-num">01</div>
+            <h3>Fundamento bíblico</h3>
+            <p>Uma leitura que acompanha a narrativa das Escrituras e considera o contexto de cada passagem.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-num">02</div>
+            <h3>Pesquisa e contexto</h3>
+            <p>Diálogo com referências históricas, arqueológicas e médicas, respeitando os limites das evidências.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-num">03</div>
+            <h3>Reflexão e fé</h3>
+            <p>Seções que convidam o leitor a relacionar o estudo da história de Cristo à própria caminhada.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section buy-section" id="edicoes">
+      <div class="container">
+        <div class="buy-head">
+          <div>
+            <div class="section-kicker">Encontre sua edição</div>
+            <h2>Onde adquirir o livro</h2>
+          </div>
+          <p>Escolha o formato e a plataforma de sua preferência. Os links abaixo levam às páginas de publicação.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="tag">Digital · E-book</div>
+            <h3>Clube de Autores</h3>
+            <p>Leia a versão digital do livro.</p>
+            <a class="btn" href="https://clubedeautores.com.br/livro/o-sofrimento-de-cristo" target="_blank" rel="noopener noreferrer">Ver e-book</a>
+          </article>
+          <article class="card">
+            <div class="tag">Impresso · Preto e branco</div>
+            <h3>UICLAP</h3>
+            <p>Edição impressa em preto e branco.</p>
+            <a class="btn" href="https://loja.uiclap.com/titulo/ua240453" target="_blank" rel="noopener noreferrer">Ver edição P&B</a>
+          </article>
+          <article class="card">
+            <div class="tag">Impresso · Colorido</div>
+            <h3>Amazon</h3>
+            <p>Edição impressa colorida.</p>
+            <a class="btn" href="https://a.co/d/0hrEPW0j" target="_blank" rel="noopener noreferrer">Ver edição colorida</a>
+          </article>
+          <article class="card">
+            <div class="tag">Impresso · Colorido</div>
+            <h3>Clube de Autores</h3>
+            <p>Edição colorida disponível na plataforma.</p>
+            <a class="btn" href="https://clubedeautores.com.br/livro/o-sofrimento-de-cristo" target="_blank" rel="noopener noreferrer">Ver edição colorida</a>
+          </article>
+          <article class="card">
+            <div class="tag">Impresso · Colorido</div>
+            <h3>UICLAP</h3>
+            <p>Edição impressa colorida.</p>
+            <a class="btn" href="https://loja.uiclap.com/titulo/ua240446" target="_blank" rel="noopener noreferrer">Ver edição colorida</a>
+          </article>
+        </div>
+        <p style="font-size:11px;color:#766662;line-height:1.7;margin:18px 0 0">Observação: o link informado para o e-book e para a edição colorida do Clube de Autores é o mesmo. Confira se essa página apresenta as duas opções de formato antes de divulgar o site.</p>
+      </div>
+    </section>
+
+    <section class="section author" id="autor">
+      <div class="container author-grid">
+        <div class="monogram" aria-hidden="true">JR</div>
+        <div>
+          <div class="section-kicker">Sobre o autor</div>
+          <h2>Júlio Richard</h2>
+          <p>Júlio Richard é o autor de <em>O sofrimento de Cristo: A arquitetura da salvação</em>. Seu interesse pelo estudo da Bíblia, da teologia e da história motivou a pesquisa e a escrita desta obra, que reúne reflexão cristã e consulta a fontes históricas, arqueológicas e médicas.</p>
+          <p>Com este livro, o autor compartilha o que pesquisou e aprendeu, convidando leitores a conhecer mais profundamente a narrativa bíblica da salvação e a refletir sobre o significado da vida, morte e ressurreição de Jesus.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <blockquote>“Não pretendo esgotar o mistério da cruz. Quero compreender por que, na esperança cristã, a entrega de Jesus abre um caminho de reconciliação para a humanidade.”</blockquote>
+      <p>O sofrimento de Cristo · Júlio Richard</p>
+    </section>
+  </main>
+
+  <footer>
+    <strong>O sofrimento de Cristo — A arquitetura da salvação</strong><br>
+    Júlio Richard · Site oficial da obra<br>
+    © <span id="year"></span> Júlio Richard. Todos os direitos reservados.
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
